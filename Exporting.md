@@ -2,14 +2,10 @@
 
 ## Mesh formats
 
-We recommend the following model formats for best compatibility:
+[All file formats supported](https://github.com/assimp/assimp/blob/master/doc/Fileformats.md) by ASSIMP are supported by Foxotron; however, we recommend the following model formats for best compatibility:
 * FBX (Autodesk Filmbox format)
 * DAE (COLLADA)
 * GLB (GLTF)
-
-The following formats might work, but don't officially support e.g. PBR:
-* 3DS (Legacy 3D Studio format)
-* OBJ (Wavefront OBJ)
 
 ## Materials
 To learn how to export materials, check [this guide](https://github.com/Gargaj/Foxotron/wiki/Exporting-materials).
