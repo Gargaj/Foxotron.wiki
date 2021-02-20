@@ -1,0 +1,28 @@
+# Tips and tricks for exporting a model
+
+## Mesh formats
+
+We recommend the following model formats for best compatibility:
+* FBX (Autodesk Filmbox format)
+* DAE (COLLADA)
+* GLB (GLTF)
+
+The following formats might work, but don't officially support e.g. PBR:
+* 3DS (Legacy 3D Studio format)
+* OBJ (Wavefront OBJ)
+
+## Texture formats
+
+**Textures will be loaded from the same folder the source model is in.**
+
+We recommend using the following texture formats:
+* PNG (Portable Network Graphics)
+* JPG (JPEG)
+* TGA (Targa)
+
+Radiance HDR textures are also supported, but are not recommended. TIFF textures are not supported at the moment.
+
+If you use an unsupported texture format, the viewer will attempt to load a replacement texture from the same folder by testing the same filename with a supported extension (i.e. if it cannot load `albedo.tif`, it will try `albedo.png`, `albedo.jpg`, and so on.)
+
+## General exporting tips
+* As the viewer doesn't support animation and will not calculate animation sequences, it is recommended to "bake" your poses.
