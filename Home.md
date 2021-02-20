@@ -1,2 +1,14 @@
+# Foxotron
+
 Hi. Welcome. Good luck.
 
+## How to load a model
+
+The following ways to load a model are supported:
+* Command line: supply the model path as command line
+* Menu: In the menu, "File" > "Open Model..." - this isn't exactly the most convenient right now. We're working on it.
+* Drag and drop: drop the model file on the window
+
+## How to export a model / supported models
+
+Read [the guide](https://github.com/Gargaj/Foxotron/wiki/Exporting) about what's supported and how to export a model.
