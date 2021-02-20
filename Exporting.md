@@ -11,6 +11,9 @@ The following formats might work, but don't officially support e.g. PBR:
 * 3DS (Legacy 3D Studio format)
 * OBJ (Wavefront OBJ)
 
+## Materials
+To learn how to export materials, check [this guide](https://github.com/Gargaj/Foxotron/wiki/Exporting-materials).
+
 ## Texture formats
 
 **Textures will be loaded from the same folder the source model is in.**
