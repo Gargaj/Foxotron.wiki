@@ -28,3 +28,7 @@ Foxotron supports the following common map types:
 You can export the above mentioned maps from Blender by setting your material up as a Principled BSDF or Specular shader like so:
 ![image](https://user-images.githubusercontent.com/1702533/108599659-c441d400-7392-11eb-83b6-6b27dadecbb4.png)
 "Base Color" is your Diffuse channel; Blender doesn't currently support an Ambient map.
+
+### Exporting Phong from 3ds max
+You can export the above mentioned maps from 3ds max by setting your material up a Standard material in the Slate material editor like so:
+![image](https://user-images.githubusercontent.com/1702533/108599802-a3c64980-7393-11eb-844d-26d2a6013096.png)
