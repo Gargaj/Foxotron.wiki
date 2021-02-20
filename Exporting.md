@@ -29,5 +29,5 @@ If you use an unsupported texture format, the viewer will attempt to load a repl
 
 ## General exporting tips
 * As the viewer doesn't support animation and will not calculate animation sequences, it is recommended to "bake" your poses.
-** In 3ds max, select "Reset Transform" in the Utilities tab
-** In Blender, select "Apply" > "All Transformation" in the Object menu
+  * In 3ds max, select "Reset Transform" in the Utilities tab
+  * In Blender, select "Apply" > "All Transformation" in the Object menu
