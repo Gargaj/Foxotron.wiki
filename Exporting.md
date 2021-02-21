@@ -7,6 +7,8 @@
 * DAE (COLLADA)
 * GLB (GLTF)
 
+If you're using Maya or 3ds max, for DAE exports it's recommended to use [OpenCOLLADA](http://www.opencollada.org/).
+
 ## Materials
 To learn how to export materials, check [this guide](https://github.com/Gargaj/Foxotron/wiki/Exporting-materials).
 
