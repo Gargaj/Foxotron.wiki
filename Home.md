@@ -12,3 +12,12 @@ The following ways to load a model are supported:
 ## How to export a model / supported models
 
 Read [the guide](https://github.com/Gargaj/Foxotron/wiki/Exporting) about what's supported and how to export a model.
+
+## Keyboard shortcuts
+* F11: Show/hide the menu on top
+* F: Refocus camera on mesh (in case you panned it too far away)
+
+## Mouse operations
+* Left click & drag: Rotate camera around model
+* Right click & drag: Rotate light / skybox
+* Middle click & drag: Pan camera around model
