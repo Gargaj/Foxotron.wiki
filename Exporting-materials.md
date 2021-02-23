@@ -9,6 +9,7 @@ Foxotron supports the following common map types:
 * Roughness
 * Metallic
 * Normal
+* Emissive
 * AO (Ambient Occlusion)
 
 ### Exporting PBR from Blender
@@ -29,6 +30,7 @@ Foxotron supports the following common map types:
 * Ambient
 * Diffuse
 * Specular
+* Emissive
 * Normal
 
 ### Exporting Phong from Blender
