@@ -25,7 +25,8 @@ Radiance HDR textures are also supported, but are not recommended. TIFF textures
 
 If you use an unsupported texture format, the viewer will attempt to load a replacement texture from the same folder by testing the same filename with a supported extension (i.e. if it cannot load `albedo.tif`, it will try `albedo.png`, `albedo.jpg`, and so on.)
 
-## General exporting tips
+## General exporting tips / caveats
 * As the viewer doesn't support animation and will not calculate animation sequences, it is recommended to "bake" your poses.
   * In 3ds max, select "Reset Transform" in the Utilities tab
   * In Blender, select "Apply" > "All Transformation" in the Object menu
+* Transparency / opacity is not currently supported
