@@ -16,6 +16,9 @@ Read [the guide](https://github.com/Gargaj/Foxotron/wiki/Exporting) about what's
 ## Keyboard shortcuts
 * F11: Show/hide the menu on top
 * F: Refocus camera on mesh (in case you panned it too far away)
+* W: Toggle visibility of wireframe / edged faces
+* C: Start or stop automatically rotating camera around the object
+* PgUp / PgDn: Cycle through the available shaders
 
 ## Mouse operations
 * Left click & drag: Rotate camera around model
