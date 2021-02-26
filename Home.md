@@ -14,13 +14,13 @@ The following ways to load a model are supported:
 Read [the guide](https://github.com/Gargaj/Foxotron/wiki/Exporting) about what's supported and how to export a model.
 
 ## Keyboard shortcuts
-* F11: Show/hide the menu on top
-* F: Refocus camera on mesh (in case you panned it too far away)
-* W: Toggle visibility of wireframe / edged faces
-* C: Start or stop automatically rotating camera around the object
-* PgUp / PgDn: Cycle through the available shaders
+* **F11** - Show/hide the menu on top
+* **F** - Refocus camera on mesh (in case you panned it too far away)
+* **W** - Toggle visibility of wireframe / edged faces
+* **C** - Start or stop automatically rotating camera around the object
+* **PgUp / PgDn** - Cycle through the available shaders
 
 ## Mouse operations
-* Left click & drag: Rotate camera around model
-* Right click & drag: Rotate light / skybox
-* Middle click & drag: Pan camera around model
+* **Left click & drag** - Rotate camera around model
+* **Right click & drag** - Rotate light / skybox
+* **Middle click & drag** - Pan camera around model
