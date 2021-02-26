@@ -6,7 +6,7 @@ Hi. Welcome. Good luck.
 
 The following ways to load a model are supported:
 * Command line: supply the model path as command line
-* Menu: In the menu, "File" > "Open Model..." - this isn't exactly the most convenient right now. We're working on it.
+* Menu: In the menu, "File" > "Open Model..."
 * Drag and drop: drop the model file on the window
 
 ## How to export a model / supported models
